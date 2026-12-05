@@ -56,3 +56,4 @@ W skrócie: możesz go używać, zmieniać i udostępniać dalej, ale jeśli pub
 ## Autor
 
 Projekt stworzony przez **@yzke** (Discord).
+Copyright © 2026 SCYTHED
