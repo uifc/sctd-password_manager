@@ -13287,64 +13287,6 @@ html.dark #modal-settings #app-bg-effects-panel .flex.items-center.gap-1:has(#bg
 </style>
 
 
-<script>
-(function () {
-    const polishToAscii = value => String(value)
-        .replace(/[ąĄćĆęĘłŁńŃóÓśŚźŹżŻ]/g, ch => ({
-            'ą':'a','Ą':'A','ć':'c','Ć':'C','ę':'e','Ę':'E',
-            'ł':'l','Ł':'L','ń':'n','Ń':'N','ó':'o','Ó':'O',
-            'ś':'s','Ś':'S','ź':'z','Ź':'Z','ż':'z','Ż':'Z'
-        })[ch]);
-    const isOrbitron = element => {
-        if (!element || element.nodeType !== 1) return false;
-        const family = getComputedStyle(element).fontFamily || '';
-        return /Orbitron/i.test(family);
-    };
-    const cleanElement = element => {
-        if (!isOrbitron(element)) return;
-        const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
-        const nodes = [];
-        while (walker.nextNode()) nodes.push(walker.currentNode);
-        nodes.forEach(node => {
-            const cleaned = polishToAscii(node.nodeValue);
-            if (cleaned !== node.nodeValue) node.nodeValue = cleaned;
-        });
-        ['title', 'aria-label', 'data-tooltip'].forEach(attribute => {
-            const value = element.getAttribute(attribute);
-            if (value) {
-                const cleaned = polishToAscii(value);
-                if (cleaned !== value) element.setAttribute(attribute, cleaned);
-            }
-        });
-    };
-    const cleanTree = root => {
-        if (!root) return;
-        if (root.nodeType === 1) {
-            cleanElement(root);
-            root.querySelectorAll('*').forEach(cleanElement);
-        } else if (root.nodeType === 3 && isOrbitron(root.parentElement)) {
-            root.nodeValue = polishToAscii(root.nodeValue);
-        }
-    };
-    const start = () => {
-        cleanTree(document.documentElement);
-        const observer = new MutationObserver(records => {
-            records.forEach(record => {
-                if (record.type === 'characterData') cleanTree(record.target);
-                else record.addedNodes.forEach(cleanTree);
-                if (record.type === 'attributes') cleanElement(record.target);
-            });
-        });
-        observer.observe(document.documentElement, {
-            subtree: true, childList: true, characterData: true,
-            attributes: true, attributeFilter: ['class', 'style', 'title', 'aria-label', 'data-tooltip']
-        });
-    };
-    if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', start, { once: true });
-    } else start();
-})();
-</script>
 
 </body>
 </html>
