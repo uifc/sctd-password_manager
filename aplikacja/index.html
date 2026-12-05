@@ -10,7 +10,7 @@
 <meta content="https://scythed.xyz" property="og:url"/>
 <meta content="website" property="og:type"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<title>SCYTHED - Menedżer haseł</title>
+<title>Scythed</title>
 
 <link href="/assets/logos/logo.png?v=2" rel="icon" type="image/png"/>
 <script src="https://cdn.tailwindcss.com"></script>
@@ -2197,6 +2197,7 @@ html.dark * {
 <div class="overflow-hidden flex-grow">
 <div class="flex items-center gap-1 min-w-0 relative" id="username-row">
 <input autocapitalize="off" autocomplete="off" autocorrect="off" class="profile-username-input font-orbitron font-extrabold text-sm animated-gradient-text bg-transparent focus:outline-none min-w-0 cursor-default" data-form-type="other" data-lpignore="true" id="username-input" maxlength="16" name="scythed-profile-name" oninput="window.scythedApp.syncUsernameInputWidth()" onkeydown="if(event.key==='Enter') { event.preventDefault(); window.scythedApp.toggleUsernameEdit(); } if(event.key==='Escape') { event.preventDefault(); window.scythedApp.cancelUsernameEdit(); }" readonly="" spellcheck="false" style="width:1px" title="Kliknij ołówek, aby zmienić nazwę" type="text" value="USER"/>
+<i aria-label="Zweryfikowane konto" class="hidden fas fa-circle-check profile-verified-icon text-[13px]" id="profile-verified-icon" title="Zweryfikowane konto"></i>
 <button aria-label="Edytuj nazwę użytkownika" class="inline-flex items-center justify-center self-center h-4 leading-none text-zinc-400 hover-brand-dynamic transition flex-shrink-0" id="username-edit-btn" onclick="window.scythedApp.toggleUsernameEdit()" title="Edytuj nazwę użytkownika" type="button"><i class="fas fa-pen text-[10px]"></i></button>
 <span class="font-orbitron font-extrabold text-sm" id="username-width-measure">USER</span>
 </div>
@@ -2217,6 +2218,7 @@ html.dark * {
 <img alt="" aria-hidden="true" class="fundator-badge-image" draggable="false" src="data:image/png;base64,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"/>
 </div>
 <div aria-label="Zasłużony" class="profile-badge-tooltip hidden fixed-owner-badge p-1.5 rounded-md border text-[9px] font-bold font-orbitron flex items-center justify-center shadow-sm glow-effect" data-tooltip="Zasłużony" id="badge-zasluzony">
+<i class="fas fa-award text-[10px]"></i>
 </div>
 <div aria-label="Łowca Błędów - Poziom 1" class="profile-badge-tooltip hidden bug-hunter-badge p-1.5 rounded-md border text-[9px] font-bold font-orbitron flex items-center justify-center shadow-sm" data-tooltip="Łowca Błędów - Poziom 1" id="badge-bug-hunter" oncontextmenu="return false">
 <span aria-hidden="true" class="bug-hunter-badge-image"></span>
@@ -5083,9 +5085,10 @@ html.dark * {
                 const adminBadge = document.getElementById('badge-admin');
                 const zasluzonyBadge = document.getElementById('badge-zasluzony');
                 const fundatorBadge = document.getElementById('badge-fundator');
+                const verifiedIcon = document.getElementById('profile-verified-icon');
                                 const u = String(username || '').toLowerCase().trim().replace(/^@/, '');
 
-                [betaBadge, initialBetaBadge, moderatorBadge, bugHunterBadge, ownerBadge, adminBadge, zasluzonyBadge, fundatorBadge]
+                [betaBadge, initialBetaBadge, moderatorBadge, bugHunterBadge, ownerBadge, adminBadge, zasluzonyBadge, fundatorBadge, verifiedIcon]
                     .forEach(el => { if (el) el.classList.add('hidden'); });
                 if (!u) return;
 
@@ -5147,6 +5150,7 @@ html.dark * {
                     betaBadge.setAttribute('data-tooltip', 'Beta Tester');
                     betaBadge.setAttribute('aria-label', 'Beta Tester');
                 }
+                if (verifiedIcon) verifiedIcon.classList.toggle('hidden', profile.verified !== true);
                 updateAccountActionButtons({ verified: profile.verified === true, hasAdminBadge: isAdmin, hasOwnerBadge: isOwner, hasModeratorBadge: isModerator, username: u });
                 if (isOwner) [adminBadge, zasluzonyBadge, bugHunterBadge, moderatorBadge, betaBadge, fundatorBadge].forEach(el => { if (el) el.classList.add('hidden'); });
             }
@@ -7277,7 +7281,7 @@ html.dark * {
                         const label = badgeLabel(b);
                         const safeLevel = b.badge === 'fundator' ? Math.max(1, Math.min(5, Number(b.level) || 1)) : Math.max(1, Math.min(3, Number(b.level) || 1));
                         const levelClass = b.badge === 'bug_hunter' ? (safeLevel === 3 ? ' bug-hunter-level-3' : (safeLevel === 2 ? ' bug-hunter-level-2' : '')) : (b.badge === 'fundator' ? ` fundator-level-${safeLevel}` : '');
-                        const badgeIcon = m.imageType === 'fundator' ? `<img alt="" aria-hidden="true" class="fundator-badge-image" draggable="false" src="${(window.SCYTHED_FUNDATOR_BADGE_ICONS && window.SCYTHED_FUNDATOR_BADGE_ICONS[safeLevel]) || window.SCYTHED_FUNDATOR_BADGE_ICON}"/>` : (m.imageType === 'bug-hunter' ? `<span aria-hidden="true" class="bug-hunter-badge-image"></span>` : (m.imageType === 'zasluzony' ? '' : `<i class="fas ${m.icon}"></i>`));
+                        const badgeIcon = m.imageType === 'fundator' ? `<img alt="" aria-hidden="true" class="fundator-badge-image" draggable="false" src="${(window.SCYTHED_FUNDATOR_BADGE_ICONS && window.SCYTHED_FUNDATOR_BADGE_ICONS[safeLevel]) || window.SCYTHED_FUNDATOR_BADGE_ICON}"/>` : (m.imageType === 'bug-hunter' ? `<span aria-hidden="true" class="bug-hunter-badge-image"></span>` : (m.imageType === 'zasluzony' ? '<i class="fas fa-award"></i>' : `<i class="fas ${m.icon}"></i>`));
                         return `<span title="${escapeHtml(label)}" aria-label="${escapeHtml(label)}" data-tooltip="${escapeHtml(label)}" class="${m.cls}${levelClass}" role="img" oncontextmenu="return false">${badgeIcon}</span>`;
                     }).join(' ') || '-';
                     const hasModeratorBadge = (u.badges || []).some(b => b.badge === 'moderator' || b.badge === 'mod');
@@ -7294,10 +7298,10 @@ html.dark * {
                     const isSzymonAccount = name.toLowerCase() === 'szymon';
                     const canManageTarget = isSzymonAccount ? String(scythedAccountUsername || '').toLowerCase() === 'szymon' : (scythedIsOwner || (!targetPrivileged && true) || isSelf);
                     const canDeleteTarget = name.toLowerCase() !== 'szymon' && (isOwnerProfile ? (scythedIsOwner && !isSelf) : (scythedIsOwner || !isAdminAccount || isSelf));
-                    const passwordButton = canManageTarget ? `<button onclick="window.scythedApp.adminChangePassword('${escapeHtml(name)}')" class="admin-theme-button px-2 py-1 rounded border text-xs font-bold">ZMIANA HASŁA</button>` : '<span class="text-xs text-zinc-500">Nie posiadasz możliwości edytowania tego konta.</span>';
-                    const del = canDeleteTarget ? `<button onclick="window.scythedApp.adminDeleteUser('${escapeHtml(name)}')" class="admin-theme-button px-2 py-1 rounded border text-xs font-bold">USUŃ KONTO</button>` : '';
+                    const passwordButton = canManageTarget ? `<button onclick="window.scythedApp.adminChangePassword(${escapeHtml(JSON.stringify(name))})" class="admin-theme-button px-2 py-1 rounded border text-xs font-bold">ZMIANA HASŁA</button>` : '<span class="text-xs text-zinc-500">Nie posiadasz możliwości edytowania tego konta.</span>';
+                    const del = canDeleteTarget ? `<button onclick="window.scythedApp.adminDeleteUser(${escapeHtml(JSON.stringify(name))})" class="admin-theme-button px-2 py-1 rounded border text-xs font-bold">USUŃ KONTO</button>` : '';
                     const badgeOptions = orderedBadges.map(b => `<option value="${escapeHtml(b.badge)}">${escapeHtml(badgeLabel(b))}</option>`).join('');
-                    const revoke = badgeOptions && !isOwnerProfile && canManageTarget ? `<div class="flex flex-wrap gap-1 mt-1"><select id="revoke-badge-${escapeHtml(name)}" class="admin-badge-select max-w-[170px] rounded border px-2 py-1 text-xs" aria-label="Wybierz odznakę do odebrania">${badgeOptions}</select><button onclick="window.scythedApp.adminRevokeBadge('${escapeHtml(name)}', document.getElementById('revoke-badge-${escapeHtml(name)}').value)" class="admin-theme-button px-2 py-1 rounded border text-xs font-bold">ODBIERZ</button></div>` : (isOwnerProfile ? '<span class="text-xs text-zinc-500">Profil właściciela.</span>' : (canManageTarget ? '<span class="text-zinc-500">Brak odznak</span>' : ''));
+                    const revoke = badgeOptions && !isOwnerProfile && canManageTarget ? `<div class="flex flex-wrap gap-1 mt-1"><select id="revoke-badge-${escapeHtml(name)}" class="admin-badge-select max-w-[170px] rounded border px-2 py-1 text-xs" aria-label="Wybierz odznakę do odebrania">${badgeOptions}</select><button onclick="window.scythedApp.adminRevokeBadge(${escapeHtml(JSON.stringify(name))}, document.getElementById(${escapeHtml(JSON.stringify('revoke-badge-' + name))}).value)" class="admin-theme-button px-2 py-1 rounded border text-xs font-bold">ODBIERZ</button></div>` : (isOwnerProfile ? '<span class="text-xs text-zinc-500">Profil właściciela.</span>' : (canManageTarget ? '<span class="text-zinc-500">Brak odznak</span>' : ''));
                     const ownerActions = canManageTarget ? `<div class="flex flex-wrap gap-1.5">${passwordButton}${del}</div>` : '<span class="text-xs text-zinc-500">Nie posiadasz możliwości edytowania tego konta.</span>';
                     return `<tr class="admin-user-row ${isOwnerProfile ? 'admin-owner-row' : ''} border-b border-zinc-200 dark:border-zinc-800 align-top"><td class="p-2 font-bold">${escapeHtml(name)}${isOwnerProfile ? '<div class="text-[10px] font-normal text-zinc-500">Właściciel projektu</div>' : ''}</td><td class="p-2">${status}</td><td class="p-2 min-w-[140px]"><div class="flex flex-wrap items-center gap-1.5">${badges}</div></td><td class="p-2"><div class="flex flex-col items-start gap-1.5">${isOwnerProfile ? ownerActions : `<div class="flex flex-wrap gap-1.5">${passwordButton}${del}</div>${revoke}`}</div></td></tr>`;
                 }).join('');
@@ -13210,6 +13214,53 @@ html.dark #modal-settings #app-bg-effects-panel .flex.items-center.gap-1:has(#bg
     #header-card,
     #header-bg-canvas {
         touch-action: pan-y !important;
+    }
+}
+</style>
+
+<style>
+.profile-verified-icon {
+    color: #1d9bf0 !important;
+    filter: drop-shadow(0 0 3px rgba(29,155,240,.28));
+    margin-left: 2px;
+    flex: 0 0 auto;
+    line-height: 1;
+    vertical-align: middle;
+}
+
+#profile-badges-container #badge-zasluzony i,
+#scythed-admin-modal .admin-list-badge.admin-list-zasluzony > i {
+    color: #e6c46b !important;
+    position: relative;
+    z-index: 1;
+}
+
+#profile-badges-container .profile-badge-tooltip#badge-zasluzony,
+#scythed-admin-modal .admin-list-badge.admin-list-zasluzony {
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+#profile-badges-container .profile-badge-tooltip#badge-zasluzony::after,
+#scythed-admin-modal .admin-list-badge.admin-list-zasluzony::after {
+    content: "" !important;
+    position: absolute !important;
+    top: -35% !important;
+    bottom: -35% !important;
+    left: 0 !important;
+    width: 34% !important;
+    background: linear-gradient(90deg, transparent, rgba(230,196,107,.6), transparent) !important;
+    transform: translateX(-150%) skewX(-18deg);
+    animation: scythedSolidBadgeShine 3.1s ease-in-out infinite !important;
+    pointer-events: none !important;
+    border: 0 !important;
+    box-shadow: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #profile-badges-container .profile-badge-tooltip#badge-zasluzony::after,
+    #scythed-admin-modal .admin-list-badge.admin-list-zasluzony::after {
+        animation: none !important;
     }
 }
 </style>
