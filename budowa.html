@@ -4,18 +4,19 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="SCYTHED" property="og:title"/>
+<meta content="TWOJE MIEJSCE NA HASŁA" property="og:description"/>
+<meta content="https://i.imgur.com/c9jDuzs.png" property="og:image"/>
+<meta content="https://scythed.xyz" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<title>SCYTHED - Menedżer haseł</title>
+
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self'; script-src 'self' https://cdn.tailwindcss.com 'sha256-92INV48AWXaEBjVicTNQCrQkaVD3dyevXZ2O1GkTXJQ=' 'sha256-8PNEfJ8hRfH4ehlprJidTOCg9JBtA5hTlUusqyQAOOE=' 'sha256-7LMYWL/yUE+/GWuKEaDUXYLQ1W5XGClbtfuXF589SOI='; script-src-attr 'none'; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; img-src 'self' https: data: blob:; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com data:; connect-src 'self' https://cdn.tailwindcss.com; upgrade-insecure-requests"/>
 <meta name="referrer" content="strict-origin-when-cross-origin"/>
 <meta content="#050609" name="theme-color"/>
 <meta content="Informacje o właścicielach nazw, znaków towarowych i grafik prezentowanych w SCYTHED." name="description"/>
-<meta content="SCYTHED" property="og:title"/>
-<meta content="MENADŻER HASEŁ" property="og:description"/>
-<meta content="https://i.imgur.com/jIS4wrD.png" property="og:image"/>
-<meta content="https://scythed.xyz" property="og:url"/>
-<meta content="website" property="og:type"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<title>Scythed</title>
-<link href="assets/logos/logo.png?v=2" rel="icon" type="image/png"/>
+<link href="/assets/logos/logo.png?v=2" rel="icon" type="image/png"/>
 
 <script src="https://cdn.tailwindcss.com"></script>
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
@@ -724,7 +725,7 @@ header > div,
     }
 }
 @media (max-width:950px) {
-    .scythed-main-nav a[href="status/index.html"] {
+    .scythed-main-nav a[href="/status"] {
         display: none;
     }
 }
@@ -736,7 +737,7 @@ header > div,
 .scythed-main-nav a i {
     color: #ff003b !important;
 }
-.scythed-topbar-actions a[href="aplikacja/index.html"] {
+.scythed-topbar-actions a[href="/aplikacja"] {
     position: relative !important;
     isolation: isolate !important;
     background: linear-gradient(110deg,#ff003b,#ff003b) !important;
@@ -746,11 +747,11 @@ header > div,
     letter-spacing: .035em !important;
     animation: appCtaAttention 2.2s ease-in-out infinite !important;
 }
-.scythed-topbar-actions a[href="aplikacja/index.html"] i {
+.scythed-topbar-actions a[href="/aplikacja"] i {
     font-size: 11px !important;
 }
 @media (max-width:950px) {
-    .scythed-main-nav a[href="status/index.html"] {
+    .scythed-main-nav a[href="/status"] {
         display: inline-flex !important;
     }
     .scythed-topbar-inner {
@@ -769,19 +770,19 @@ header > div,
     }
 }
 @media (prefers-reduced-motion:reduce) {
-    .scythed-topbar-actions a[href="aplikacja/index.html"],.nav-shop-action {
+    .scythed-topbar-actions a[href="/aplikacja"],.nav-shop-action {
         animation: none !important;
     }
 }
-.scythed-topbar-actions a[href="aplikacja/index.html"] {
+.scythed-topbar-actions a[href="/aplikacja"] {
     animation: appCtaBlink 2.8s ease-in-out infinite !important;
     transform: none !important;
 }
-.scythed-topbar-actions a[href="aplikacja/index.html"]:hover {
+.scythed-topbar-actions a[href="/aplikacja"]:hover {
     transform: none !important;
 }
 @media (prefers-reduced-motion:reduce) {
-    .scythed-topbar-actions a[href="aplikacja/index.html"] {
+    .scythed-topbar-actions a[href="/aplikacja"] {
         animation: none !important;
     }
 }
@@ -836,15 +837,15 @@ header > div,
     margin-right: 5px !important;
     font-size: 10px !important;
 }
-.scythed-topbar-actions a[href="aplikacja/index.html"],
-a.btn-glow[href="aplikacja/index.html"] {
+.scythed-topbar-actions a[href="/aplikacja"],
+a.btn-glow[href="/aplikacja"] {
     position: relative !important;
     isolation: isolate !important;
     overflow: hidden !important;
     background: linear-gradient(110deg,#ff003b 0%,#ff003b 48%,#ff003b 100%) !important;
 }
-.scythed-topbar-actions a[href="aplikacja/index.html"]::after,
-a.btn-glow[href="aplikacja/index.html"]::after {
+.scythed-topbar-actions a[href="/aplikacja"]::after,
+a.btn-glow[href="/aplikacja"]::after {
     content: "";
     position: absolute;
     z-index: -1;
@@ -858,8 +859,8 @@ a.btn-glow[href="aplikacja/index.html"]::after {
     animation: scythedAppShimmer 3.2s ease-in-out infinite;
 }
 @media (prefers-reduced-motion:reduce) {
-    .scythed-topbar-actions a[href="aplikacja/index.html"]::after,
-  a.btn-glow[href="aplikacja/index.html"]::after {
+    .scythed-topbar-actions a[href="/aplikacja"]::after,
+  a.btn-glow[href="/aplikacja"]::after {
         animation: none !important;
         display: none !important;
     }
@@ -934,20 +935,20 @@ a.btn-glow[href="aplikacja/index.html"]::after {
     height: 34px;
     object-fit: contain;
 }
-.scythed-topbar-actions a[href="aplikacja/index.html"] {
+.scythed-topbar-actions a[href="/aplikacja"] {
     position: relative !important;
     border: 1px solid rgba(255,70,105,.9) !important;
     color: #fff !important;
     box-shadow: 0 6px 20px rgba(255,0,51,.22) !important;
     transition: background .18s ease, box-shadow .18s ease, transform .18s ease, border-color .18s ease !important;
 }
-.scythed-topbar-actions a[href="aplikacja/index.html"]:hover {
+.scythed-topbar-actions a[href="/aplikacja"]:hover {
     background: #ff003b !important;
     border-color: #ff8da5 !important;
     box-shadow: 0 0 0 3px rgba(255,0,51,.22), 0 10px 28px rgba(255,0,51,.42) !important;
     transform: translateY(-2px) scale(1.025) !important;
 }
-.scythed-topbar-actions a[href="aplikacja/index.html"]:focus-visible,
+.scythed-topbar-actions a[href="/aplikacja"]:focus-visible,
 .terms-open:focus-visible, .terms-close:focus-visible, .terms-bottom button:focus-visible {
     outline: 2px solid #fff !important;
     outline-offset: 3px !important;
@@ -989,14 +990,14 @@ a.btn-glow[href="aplikacja/index.html"]::after {
         background: rgba(255,255,255,.045) !important;
         color: #fff !important;
     }
-    .scythed-topbar-actions a[href="aplikacja/index.html"] {
+    .scythed-topbar-actions a[href="/aplikacja"] {
         background: rgba(255,0,51,.14) !important;
         border-color: rgba(255,0,51,.58) !important;
     }
     .scythed-topbar-actions a:hover {
         background: rgba(255,255,255,.12) !important;
     }
-    .scythed-topbar-actions a[href="aplikacja/index.html"]:hover {
+    .scythed-topbar-actions a[href="/aplikacja"]:hover {
         background: #ff003b !important;
         border-color: #ff8da5 !important;
     }
@@ -1079,7 +1080,7 @@ a.btn-glow[href="aplikacja/index.html"]::after {
     background: rgba(255,0,51,.09);
     transform: translateY(-1px);
 }
-.scythed-topbar-actions a[href="aplikacja/index.html"] {
+.scythed-topbar-actions a[href="/aplikacja"] {
     animation: none !important;
     transform: none !important;
     background: #ff003b !important;
@@ -1087,18 +1088,18 @@ a.btn-glow[href="aplikacja/index.html"]::after {
     box-shadow: 0 6px 19px rgba(255,0,51,.20) !important;
     transition: background-color .18s ease, color .18s ease, border-color .18s ease, box-shadow .18s ease !important;
 }
-.scythed-topbar-actions a[href="aplikacja/index.html"]:hover {
+.scythed-topbar-actions a[href="/aplikacja"]:hover {
     background: #ff003b !important;
     color: #fff !important;
     border-color: #ff91a8 !important;
     box-shadow: 0 0 0 2px rgba(255,49,88,.16),0 7px 22px rgba(255,0,51,.28) !important;
     transform: none !important;
 }
-.scythed-topbar-actions a[href="aplikacja/index.html"]:active {
+.scythed-topbar-actions a[href="/aplikacja"]:active {
     background: #ff003b !important;
     transform: none !important;
 }
-.scythed-topbar-actions a[href="aplikacja/index.html"]::after {
+.scythed-topbar-actions a[href="/aplikacja"]::after {
     display: none !important;
     content: none !important;
 }
@@ -2466,20 +2467,20 @@ a.btn-glow[href="aplikacja/index.html"]::after {
     margin: 0 !important;
     font-size: 13px !important;
 }
-.scythed-topbar-actions a[href="aplikacja/index.html"] {
+.scythed-topbar-actions a[href="/aplikacja"] {
     background: #ff003b !important;
     border-color: #ff003b !important;
     color: #ffffff !important;
     box-shadow: 0 5px 16px rgba(255,0,51,.18) !important;
 }
-.scythed-topbar-actions a[href="aplikacja/index.html"]:hover,
-.scythed-topbar-actions a[href="aplikacja/index.html"]:focus-visible {
+.scythed-topbar-actions a[href="/aplikacja"]:hover,
+.scythed-topbar-actions a[href="/aplikacja"]:focus-visible {
     background: #ff003b !important;
     border-color: #ff003b !important;
     color: #ffffff !important;
     box-shadow: 0 5px 16px rgba(255,0,51,.18) !important;
 }
-.scythed-topbar-actions a[href="aplikacja/index.html"] i {
+.scythed-topbar-actions a[href="/aplikacja"] i {
     color: #ffffff !important;
     animation: scythedAppIconGlow 2.4s ease-in-out infinite !important;
 }
@@ -2758,7 +2759,7 @@ a.btn-glow[href="aplikacja/index.html"]::after {
     #hero-stat-value,
     #hero-stat-label,
     .platform-item,
-    .scythed-topbar-actions a[href="aplikacja/index.html"] i {
+    .scythed-topbar-actions a[href="/aplikacja"] i {
         transition: none !important;
         animation: none !important;
     }
@@ -2864,10 +2865,10 @@ a.btn-glow[href="aplikacja/index.html"]::after {
         transition: border-color .18s ease,background-color .18s ease,color .18s ease !important;
     }
 }
-.scythed-topbar-actions a[href="aplikacja/index.html"],
-.scythed-topbar-actions a[href="aplikacja/index.html"]:link,
-.scythed-topbar-actions a[href="aplikacja/index.html"]:visited,
-.scythed-topbar-actions a[href="aplikacja/index.html"]:active {
+.scythed-topbar-actions a[href="/aplikacja"],
+.scythed-topbar-actions a[href="/aplikacja"]:link,
+.scythed-topbar-actions a[href="/aplikacja"]:visited,
+.scythed-topbar-actions a[href="/aplikacja"]:active {
     position: relative !important;
     background: #ff003b !important;
     border: 1px solid rgba(255,83,119,.72) !important;
@@ -2878,8 +2879,8 @@ a.btn-glow[href="aplikacja/index.html"]::after {
     animation: none !important;
     transition: box-shadow .2s ease,border-color .2s ease,background-color .2s ease !important;
 }
-.scythed-topbar-actions a[href="aplikacja/index.html"]:hover,
-.scythed-topbar-actions a[href="aplikacja/index.html"]:focus-visible {
+.scythed-topbar-actions a[href="/aplikacja"]:hover,
+.scythed-topbar-actions a[href="/aplikacja"]:focus-visible {
     background: #ff003b !important;
     border-color: #ff7392 !important;
     color: #fff !important;
@@ -2888,15 +2889,15 @@ a.btn-glow[href="aplikacja/index.html"]::after {
     scale: 1 !important;
     animation: none !important;
 }
-.scythed-topbar-actions a[href="aplikacja/index.html"]::before,
-.scythed-topbar-actions a[href="aplikacja/index.html"]::after {
+.scythed-topbar-actions a[href="/aplikacja"]::before,
+.scythed-topbar-actions a[href="/aplikacja"]::after {
     content: none !important;
     display: none !important;
     animation: none !important;
 }
-.scythed-topbar-actions a[href="aplikacja/index.html"] i,
-.scythed-topbar-actions a[href="aplikacja/index.html"]:hover i,
-.scythed-topbar-actions a[href="aplikacja/index.html"]:focus-visible i {
+.scythed-topbar-actions a[href="/aplikacja"] i,
+.scythed-topbar-actions a[href="/aplikacja"]:hover i,
+.scythed-topbar-actions a[href="/aplikacja"]:focus-visible i {
     color: #fff !important;
     font-size: 11px !important;
     line-height: 1 !important;
@@ -2965,8 +2966,8 @@ a.btn-glow[href="aplikacja/index.html"]::after {
     }
 }
 @media (prefers-reduced-motion:reduce) {
-    .scythed-topbar-actions a[href="aplikacja/index.html"],
-  .scythed-topbar-actions a[href="aplikacja/index.html"] i,
+    .scythed-topbar-actions a[href="/aplikacja"],
+  .scythed-topbar-actions a[href="/aplikacja"] i,
   .version-pill:before,
   .site-footer .terms-open {
         animation: none !important;
@@ -3041,10 +3042,10 @@ a.btn-glow[href="aplikacja/index.html"]::after {
 .scythed-topbar .scythed-main-nav > a:focus-visible i {
     color: var(--scythed-dark-red) !important;
 }
-.scythed-topbar-actions a[href="aplikacja/index.html"],
-.scythed-topbar-actions a[href="aplikacja/index.html"]:link,
-.scythed-topbar-actions a[href="aplikacja/index.html"]:visited,
-.scythed-topbar-actions a[href="aplikacja/index.html"]:active {
+.scythed-topbar-actions a[href="/aplikacja"],
+.scythed-topbar-actions a[href="/aplikacja"]:link,
+.scythed-topbar-actions a[href="/aplikacja"]:visited,
+.scythed-topbar-actions a[href="/aplikacja"]:active {
     background: var(--scythed-dark-red) !important;
     background-color: var(--scythed-dark-red) !important;
     border: 1px solid var(--scythed-dark-red) !important;
@@ -3055,8 +3056,8 @@ a.btn-glow[href="aplikacja/index.html"]::after {
     animation: none !important;
     transition: box-shadow .2s ease,border-color .2s ease,background-color .2s ease !important;
 }
-.scythed-topbar-actions a[href="aplikacja/index.html"]:hover,
-.scythed-topbar-actions a[href="aplikacja/index.html"]:focus-visible {
+.scythed-topbar-actions a[href="/aplikacja"]:hover,
+.scythed-topbar-actions a[href="/aplikacja"]:focus-visible {
     background: var(--scythed-dark-red-hover) !important;
     border-color: var(--scythed-dark-red) !important;
     color: #fff !important;
@@ -3065,9 +3066,9 @@ a.btn-glow[href="aplikacja/index.html"]::after {
     scale: 1 !important;
     animation: none !important;
 }
-.scythed-topbar-actions a[href="aplikacja/index.html"] i,
-.scythed-topbar-actions a[href="aplikacja/index.html"]:hover i,
-.scythed-topbar-actions a[href="aplikacja/index.html"]:focus-visible i {
+.scythed-topbar-actions a[href="/aplikacja"] i,
+.scythed-topbar-actions a[href="/aplikacja"]:hover i,
+.scythed-topbar-actions a[href="/aplikacja"]:focus-visible i {
     color: #fff !important;
     font-size: 11px !important;
     line-height: 1 !important;
@@ -3075,9 +3076,9 @@ a.btn-glow[href="aplikacja/index.html"]::after {
     scale: 1 !important;
     animation: none !important;
 }
-.scythed-topbar-actions a:not([href="aplikacja/index.html"]),
-.scythed-topbar-actions a:not([href="aplikacja/index.html"]):link,
-.scythed-topbar-actions a:not([href="aplikacja/index.html"]):visited {
+.scythed-topbar-actions a:not([href="/aplikacja"]),
+.scythed-topbar-actions a:not([href="/aplikacja"]):link,
+.scythed-topbar-actions a:not([href="/aplikacja"]):visited {
     background: var(--scythed-dark-card) !important;
     border: 1px solid var(--scythed-dark-border) !important;
     color: #d4d4d8 !important;
@@ -3087,13 +3088,13 @@ a.btn-glow[href="aplikacja/index.html"]::after {
     animation: none !important;
     transition: background-color .18s ease,border-color .18s ease,color .18s ease !important;
 }
-.scythed-topbar-actions a:not([href="aplikacja/index.html"]):hover,
-.scythed-topbar-actions a:not([href="aplikacja/index.html"]):focus-visible {
+.scythed-topbar-actions a:not([href="/aplikacja"]):hover,
+.scythed-topbar-actions a:not([href="/aplikacja"]):focus-visible {
     background: var(--scythed-dark-raised) !important;
     border-color: var(--scythed-dark-border) !important;
     color: #fff !important;
 }
-.scythed-topbar-actions a:not([href="aplikacja/index.html"]) i {
+.scythed-topbar-actions a:not([href="/aplikacja"]) i {
     color: var(--scythed-dark-red) !important;
 }
 @media (max-width:767px) {
@@ -5341,7 +5342,7 @@ main a.contact-cta-button:active {
     -webkit-text-fill-color: #ff003b !important;
 }
 </style>
-<style id="scythed-shared-navigation-and-footer">
+<style>
 html, body {
     overflow-x: clip !important;
 }
@@ -5951,7 +5952,7 @@ header.scythed-topbar .scythed-topbar-actions a.scythed-application-cta::after {
 }
 </style>
 
-<style id="owners-header-final-fix">
+<style>
 .scythed-topbar .scythed-brand,
 .scythed-topbar .scythed-brand > span,
 .scythed-topbar .scythed-brand > span .brand-red {
@@ -6056,7 +6057,7 @@ header.scythed-topbar .scythed-topbar-actions a.scythed-application-cta::after {
 }
 </style>
 
-<style id="owners-construction-content">
+<style>
 .owners-construction-main {
     display: flex;
     align-items: center;
@@ -6237,12 +6238,12 @@ header.scythed-topbar .scythed-topbar-actions a.scythed-application-cta::after {
 <header class="scythed-topbar sticky top-0 z-50 w-full">
 <div class="scythed-topbar-inner">
 <div aria-label="SCYTHED" class="scythed-brand">
-<img alt="SCYTHED" class="scythed-brand-mark" src="assets/logos/logo.gif"/>
+<img alt="SCYTHED" class="scythed-brand-mark" src="/assets/logos/logo.gif"/>
 <span>SCYTH<span class="brand-red">ED</span></span>
 </div>
-<nav aria-label="Nawigacja główna" class="scythed-main-nav"><a aria-label="Strona główna" href="index.html"><i aria-hidden="true" class="fas fa-house"></i><span>STRONA GŁÓWNA</span></a></nav>
+<nav aria-label="Nawigacja główna" class="scythed-main-nav"><a aria-label="Strona główna" href="/"><i aria-hidden="true" class="fas fa-house"></i><span>STRONA GŁÓWNA</span></a></nav>
 <div class="scythed-topbar-actions">
-<a class="scythed-application-cta px-3 py-1.5 text-white text-xs font-bold rounded-full border transition flex items-center gap-2 shadow-sm" href="aplikacja/index.html" title="Otwórz aplikację">
+<a class="scythed-application-cta px-3 py-1.5 text-white text-xs font-bold rounded-full border transition flex items-center gap-2 shadow-sm" href="/aplikacja" title="Otwórz aplikację">
 <i aria-hidden="true" class="fas fa-play"></i>
 <span>PRZEJDŹ DO APLIKACJI</span>
 </a>
@@ -6252,7 +6253,7 @@ header.scythed-topbar .scythed-topbar-actions a.scythed-application-cta::after {
 <main class="page flex-1 relative z-10 owners-construction-main">
   <section class="owners-construction-panel" aria-labelledby="owners-construction-title">
     <div class="owners-construction-image-wrap">
-      <img src="assets/logos/praca.png" alt="Ilustracja prac nad stroną" class="owners-construction-image">
+      <img src="/assets/logos/praca.png" alt="Ilustracja prac nad stroną" class="owners-construction-image">
     </div>
     <div class="owners-construction-copy">
       <span class="owners-construction-eyebrow">scythed.xyz</span>
@@ -6305,7 +6306,7 @@ header.scythed-topbar .scythed-topbar-actions a.scythed-application-cta::after {
 <div class="terms-bottom"><span>SCYTHED · SECURE YOUR WORLD</span><button id="termsDone" type="button">Rozumiem</button></div>
 </div>
 </dialog>
-<script id="scythed-owners-shared-actions">
+<script>
 (() => {
     const dialog = document.getElementById('termsDialog');
     const open = document.getElementById('termsOpen');
@@ -6345,7 +6346,7 @@ header.scythed-topbar .scythed-topbar-actions a.scythed-application-cta::after {
 })();
 </script>
 
-<style id="brand-panel-hover-and-cta-restore">
+<style>
 @media (min-width:768px) {
     .scythed-topbar-actions {
         margin-left: 10px !important;
@@ -6362,7 +6363,7 @@ header.scythed-topbar .scythed-topbar-actions a.scythed-application-cta::after {
 }
 </style>
 
-<script id="owners-device-local-clock">
+<script>
 (() => {
   const clock = document.getElementById('deviceLocalClock');
   if (!clock) return;
@@ -6377,7 +6378,7 @@ header.scythed-topbar .scythed-topbar-actions a.scythed-application-cta::after {
 })();
 </script>
 
-<style id="owners-construction-image-motion">
+<style>
 .owners-construction-image-wrap {
     position: relative;
     isolation: isolate;
@@ -6440,7 +6441,7 @@ header.scythed-topbar .scythed-topbar-actions a.scythed-application-cta::after {
 </style>
 
 </body></html>
-<style id="owners-navigation-and-footer-fix">
+<style>
 .scythed-main-nav a {
     display: inline-flex !important;
     align-items: center !important;
@@ -6476,9 +6477,9 @@ header.scythed-topbar .scythed-topbar-actions a.scythed-application-cta::after {
     padding-bottom: 42px !important;
     margin-bottom: 0 !important;
 }
-.scythed-topbar .scythed-main-nav > a[href="index.html"],
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:link,
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:visited {
+.scythed-topbar .scythed-main-nav > a[href="/"],
+.scythed-topbar .scythed-main-nav > a[href="/"]:link,
+.scythed-topbar .scythed-main-nav > a[href="/"]:visited {
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
@@ -6501,9 +6502,9 @@ header.scythed-topbar .scythed-topbar-actions a.scythed-application-cta::after {
     animation: none !important;
     transition: color .18s ease !important;
 }
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:hover,
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:focus-visible,
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:active {
+.scythed-topbar .scythed-main-nav > a[href="/"]:hover,
+.scythed-topbar .scythed-main-nav > a[href="/"]:focus-visible,
+.scythed-topbar .scythed-main-nav > a[href="/"]:active {
     background: transparent !important;
     background-color: transparent !important;
     border: 0 !important;
@@ -6511,10 +6512,10 @@ header.scythed-topbar .scythed-topbar-actions a.scythed-application-cta::after {
     color: #fff !important;
     transform: none !important;
 }
-.scythed-topbar .scythed-main-nav > a[href="index.html"] > i,
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:hover > i,
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:focus-visible > i,
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:active > i {
+.scythed-topbar .scythed-main-nav > a[href="/"] > i,
+.scythed-topbar .scythed-main-nav > a[href="/"]:hover > i,
+.scythed-topbar .scythed-main-nav > a[href="/"]:focus-visible > i,
+.scythed-topbar .scythed-main-nav > a[href="/"]:active > i {
     color: #ff003b !important;
     font-size: 10px !important;
     margin: 0 !important;
@@ -6527,12 +6528,12 @@ header.scythed-topbar .scythed-topbar-actions a.scythed-application-cta::after {
         height: 38px !important;
         flex: 0 0 35px !important;
     }
-    .scythed-topbar .scythed-main-nav > a[href="index.html"],
-  .scythed-topbar .scythed-main-nav > a[href="index.html"]:link,
-  .scythed-topbar .scythed-main-nav > a[href="index.html"]:visited,
-  .scythed-topbar .scythed-main-nav > a[href="index.html"]:hover,
-  .scythed-topbar .scythed-main-nav > a[href="index.html"]:focus-visible,
-  .scythed-topbar .scythed-main-nav > a[href="index.html"]:active {
+    .scythed-topbar .scythed-main-nav > a[href="/"],
+  .scythed-topbar .scythed-main-nav > a[href="/"]:link,
+  .scythed-topbar .scythed-main-nav > a[href="/"]:visited,
+  .scythed-topbar .scythed-main-nav > a[href="/"]:hover,
+  .scythed-topbar .scythed-main-nav > a[href="/"]:focus-visible,
+  .scythed-topbar .scythed-main-nav > a[href="/"]:active {
         display: inline-flex !important;
         flex: 0 0 36px !important;
         width: 36px !important;
@@ -6552,13 +6553,13 @@ header.scythed-topbar .scythed-topbar-actions a.scythed-application-cta::after {
         transform: none !important;
         animation: none !important;
     }
-    .scythed-topbar .scythed-main-nav > a[href="index.html"] > span {
+    .scythed-topbar .scythed-main-nav > a[href="/"] > span {
         display: none !important;
     }
-    .scythed-topbar .scythed-main-nav > a[href="index.html"] > i,
-  .scythed-topbar .scythed-main-nav > a[href="index.html"]:hover > i,
-  .scythed-topbar .scythed-main-nav > a[href="index.html"]:focus-visible > i,
-  .scythed-topbar .scythed-main-nav > a[href="index.html"]:active > i {
+    .scythed-topbar .scythed-main-nav > a[href="/"] > i,
+  .scythed-topbar .scythed-main-nav > a[href="/"]:hover > i,
+  .scythed-topbar .scythed-main-nav > a[href="/"]:focus-visible > i,
+  .scythed-topbar .scythed-main-nav > a[href="/"]:active > i {
         display: inline-block !important;
         color: #ff003b !important;
         font-size: 15px !important;
@@ -6569,10 +6570,10 @@ header.scythed-topbar .scythed-topbar-actions a.scythed-application-cta::after {
 }
 </style>
 
-<style id="owners-home-nav-landing-exact">
-.scythed-topbar .scythed-main-nav > a[href="index.html"],
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:link,
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:visited {
+<style>
+.scythed-topbar .scythed-main-nav > a[href="/"],
+.scythed-topbar .scythed-main-nav > a[href="/"]:link,
+.scythed-topbar .scythed-main-nav > a[href="/"]:visited {
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
@@ -6597,9 +6598,9 @@ header.scythed-topbar .scythed-topbar-actions a.scythed-application-cta::after {
     animation: none !important;
     transition: color .18s ease !important;
 }
-.scythed-topbar .scythed-main-nav > a[href="index.html"] > span,
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:hover > span,
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:focus-visible > span {
+.scythed-topbar .scythed-main-nav > a[href="/"] > span,
+.scythed-topbar .scythed-main-nav > a[href="/"]:hover > span,
+.scythed-topbar .scythed-main-nav > a[href="/"]:focus-visible > span {
     display: inline !important;
     font-family: inherit !important;
     font-size: inherit !important;
@@ -6609,9 +6610,9 @@ header.scythed-topbar .scythed-topbar-actions a.scythed-application-cta::after {
     text-transform: inherit !important;
     white-space: nowrap !important;
 }
-.scythed-topbar .scythed-main-nav > a[href="index.html"] > i,
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:hover > i,
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:focus-visible > i {
+.scythed-topbar .scythed-main-nav > a[href="/"] > i,
+.scythed-topbar .scythed-main-nav > a[href="/"]:hover > i,
+.scythed-topbar .scythed-main-nav > a[href="/"]:focus-visible > i {
     display: inline-block !important;
     margin: 0 1px 0 0 !important;
     color: #ff003b !important;
@@ -6621,8 +6622,8 @@ header.scythed-topbar .scythed-topbar-actions a.scythed-application-cta::after {
     animation: none !important;
     transition: color .18s ease !important;
 }
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:hover,
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:focus-visible {
+.scythed-topbar .scythed-main-nav > a[href="/"]:hover,
+.scythed-topbar .scythed-main-nav > a[href="/"]:focus-visible {
     color: #fff !important;
     background: transparent !important;
     background-color: transparent !important;
@@ -6631,20 +6632,20 @@ header.scythed-topbar .scythed-topbar-actions a.scythed-application-cta::after {
     transform: none !important;
 }
 @media (min-width:768px) and (max-width:1100px) {
-    .scythed-topbar .scythed-main-nav > a[href="index.html"],
-    .scythed-topbar .scythed-main-nav > a[href="index.html"]:link,
-    .scythed-topbar .scythed-main-nav > a[href="index.html"]:visited {
+    .scythed-topbar .scythed-main-nav > a[href="/"],
+    .scythed-topbar .scythed-main-nav > a[href="/"]:link,
+    .scythed-topbar .scythed-main-nav > a[href="/"]:visited {
         font-size: 10px !important;
     }
 }
 @media (max-width:767px) {
-    .scythed-topbar .scythed-main-nav > a[href="index.html"],
-    .scythed-topbar .scythed-main-nav > a[href="index.html"]:link,
-    .scythed-topbar .scythed-main-nav > a[href="index.html"]:visited,
-    .scythed-topbar .scythed-main-nav > a[href="index.html"]:hover,
-    .scythed-topbar .scythed-main-nav > a[href="index.html"]:focus,
-    .scythed-topbar .scythed-main-nav > a[href="index.html"]:focus-visible,
-    .scythed-topbar .scythed-main-nav > a[href="index.html"]:active {
+    .scythed-topbar .scythed-main-nav > a[href="/"],
+    .scythed-topbar .scythed-main-nav > a[href="/"]:link,
+    .scythed-topbar .scythed-main-nav > a[href="/"]:visited,
+    .scythed-topbar .scythed-main-nav > a[href="/"]:hover,
+    .scythed-topbar .scythed-main-nav > a[href="/"]:focus,
+    .scythed-topbar .scythed-main-nav > a[href="/"]:focus-visible,
+    .scythed-topbar .scythed-main-nav > a[href="/"]:active {
         box-sizing: border-box !important;
         display: inline-flex !important;
         flex: 0 0 34px !important;
@@ -6670,13 +6671,13 @@ header.scythed-topbar .scythed-topbar-actions a.scythed-application-cta::after {
         animation: none !important;
         transition: border-color .16s ease,background-color .16s ease !important;
     }
-    .scythed-topbar .scythed-main-nav > a[href="index.html"] > span {
+    .scythed-topbar .scythed-main-nav > a[href="/"] > span {
         display: none !important;
     }
-    .scythed-topbar .scythed-main-nav > a[href="index.html"] > i,
-    .scythed-topbar .scythed-main-nav > a[href="index.html"]:hover > i,
-    .scythed-topbar .scythed-main-nav > a[href="index.html"]:focus-visible > i,
-    .scythed-topbar .scythed-main-nav > a[href="index.html"]:active > i {
+    .scythed-topbar .scythed-main-nav > a[href="/"] > i,
+    .scythed-topbar .scythed-main-nav > a[href="/"]:hover > i,
+    .scythed-topbar .scythed-main-nav > a[href="/"]:focus-visible > i,
+    .scythed-topbar .scythed-main-nav > a[href="/"]:active > i {
         display: inline-block !important;
         width: auto !important;
         height: auto !important;
@@ -6689,26 +6690,26 @@ header.scythed-topbar .scythed-topbar-actions a.scythed-application-cta::after {
         animation: none !important;
         transition: color .16s ease !important;
     }
-    .scythed-topbar .scythed-main-nav > a[href="index.html"]:hover,
-    .scythed-topbar .scythed-main-nav > a[href="index.html"]:focus-visible,
-    .scythed-topbar .scythed-main-nav > a[href="index.html"]:active {
+    .scythed-topbar .scythed-main-nav > a[href="/"]:hover,
+    .scythed-topbar .scythed-main-nav > a[href="/"]:focus-visible,
+    .scythed-topbar .scythed-main-nav > a[href="/"]:active {
         border-color: #52525b !important;
         background: #27272a !important;
         color: #fff !important;
     }
-    .scythed-topbar .scythed-main-nav > a[href="index.html"]:hover > i,
-    .scythed-topbar .scythed-main-nav > a[href="index.html"]:focus-visible > i,
-    .scythed-topbar .scythed-main-nav > a[href="index.html"]:active > i {
+    .scythed-topbar .scythed-main-nav > a[href="/"]:hover > i,
+    .scythed-topbar .scythed-main-nav > a[href="/"]:focus-visible > i,
+    .scythed-topbar .scythed-main-nav > a[href="/"]:active > i {
         color: #fff !important;
     }
 }
 @media (max-width:360px) {
-    .scythed-topbar .scythed-main-nav > a[href="index.html"],
-    .scythed-topbar .scythed-main-nav > a[href="index.html"]:link,
-    .scythed-topbar .scythed-main-nav > a[href="index.html"]:visited,
-    .scythed-topbar .scythed-main-nav > a[href="index.html"]:hover,
-    .scythed-topbar .scythed-main-nav > a[href="index.html"]:focus-visible,
-    .scythed-topbar .scythed-main-nav > a[href="index.html"]:active {
+    .scythed-topbar .scythed-main-nav > a[href="/"],
+    .scythed-topbar .scythed-main-nav > a[href="/"]:link,
+    .scythed-topbar .scythed-main-nav > a[href="/"]:visited,
+    .scythed-topbar .scythed-main-nav > a[href="/"]:hover,
+    .scythed-topbar .scythed-main-nav > a[href="/"]:focus-visible,
+    .scythed-topbar .scythed-main-nav > a[href="/"]:active {
         flex-basis: 32px !important;
         width: 32px !important;
         min-width: 32px !important;
@@ -6719,7 +6720,7 @@ header.scythed-topbar .scythed-topbar-actions a.scythed-application-cta::after {
 }
 </style>
 
-<style id="owners-landing-exact-typography-and-theme">
+<style>
 :root {
     --scythed-v17-bg: #040406;
     --scythed-v17-surface: #0a0a0e;
@@ -6746,9 +6747,9 @@ html.dark body.ambient-bg {
     background-attachment: scroll !important;
     background-repeat: no-repeat !important;
 }
-.scythed-topbar .scythed-main-nav > a[href="index.html"],
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:link,
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:visited {
+.scythed-topbar .scythed-main-nav > a[href="/"],
+.scythed-topbar .scythed-main-nav > a[href="/"]:link,
+.scythed-topbar .scythed-main-nav > a[href="/"]:visited {
     font-family: "Rajdhani",sans-serif !important;
     font-size: 12px !important;
     font-weight: 700 !important;
@@ -6767,9 +6768,9 @@ html.dark body.ambient-bg {
     animation: none !important;
     transition: color .18s ease !important;
 }
-.scythed-topbar .scythed-main-nav > a[href="index.html"] > span,
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:hover > span,
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:focus-visible > span {
+.scythed-topbar .scythed-main-nav > a[href="/"] > span,
+.scythed-topbar .scythed-main-nav > a[href="/"]:hover > span,
+.scythed-topbar .scythed-main-nav > a[href="/"]:focus-visible > span {
     display: inline !important;
     font-family: var(--scythed-ui-font) !important;
     font-size: 12px !important;
@@ -6779,9 +6780,9 @@ html.dark body.ambient-bg {
     text-transform: uppercase !important;
     white-space: nowrap !important;
 }
-.scythed-topbar .scythed-main-nav > a[href="index.html"] > i,
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:hover > i,
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:focus-visible > i {
+.scythed-topbar .scythed-main-nav > a[href="/"] > i,
+.scythed-topbar .scythed-main-nav > a[href="/"]:hover > i,
+.scythed-topbar .scythed-main-nav > a[href="/"]:focus-visible > i {
     color: #ff003b !important;
     font-size: 11px !important;
     line-height: 11px !important;
@@ -6789,8 +6790,8 @@ html.dark body.ambient-bg {
     transform: none !important;
     animation: none !important;
 }
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:hover,
-.scythed-topbar .scythed-main-nav > a[href="index.html"]:focus-visible {
+.scythed-topbar .scythed-main-nav > a[href="/"]:hover,
+.scythed-topbar .scythed-main-nav > a[href="/"]:focus-visible {
     color: #fff !important;
     background: transparent !important;
     background-color: transparent !important;
@@ -6807,12 +6808,12 @@ html.dark body.ambient-bg {
         background: rgba(10,10,14,.94) !important;
         background-color: rgba(10,10,14,.94) !important;
     }
-    html.dark body header.scythed-topbar .scythed-main-nav > a[href="index.html"],
-  html.dark body header.scythed-topbar .scythed-main-nav > a[href="index.html"]:link,
-  html.dark body header.scythed-topbar .scythed-main-nav > a[href="index.html"]:visited,
-  html.dark body header.scythed-topbar .scythed-main-nav > a[href="index.html"]:hover,
-  html.dark body header.scythed-topbar .scythed-main-nav > a[href="index.html"]:focus-visible,
-  html.dark body header.scythed-topbar .scythed-main-nav > a[href="index.html"]:active {
+    html.dark body header.scythed-topbar .scythed-main-nav > a[href="/"],
+  html.dark body header.scythed-topbar .scythed-main-nav > a[href="/"]:link,
+  html.dark body header.scythed-topbar .scythed-main-nav > a[href="/"]:visited,
+  html.dark body header.scythed-topbar .scythed-main-nav > a[href="/"]:hover,
+  html.dark body header.scythed-topbar .scythed-main-nav > a[href="/"]:focus-visible,
+  html.dark body header.scythed-topbar .scythed-main-nav > a[href="/"]:active {
         box-sizing: border-box !important;
         display: inline-flex !important;
         flex: 0 0 34px !important;
@@ -6837,12 +6838,12 @@ html.dark body.ambient-bg {
         transform: none !important;
         animation: none !important;
     }
-    html.dark body header.scythed-topbar .scythed-main-nav > a[href="index.html"] > span {
+    html.dark body header.scythed-topbar .scythed-main-nav > a[href="/"] > span {
         display: none !important;
     }
-    html.dark body header.scythed-topbar .scythed-main-nav > a[href="index.html"] > i,
-  html.dark body header.scythed-topbar .scythed-main-nav > a[href="index.html"]:hover > i,
-  html.dark body header.scythed-topbar .scythed-main-nav > a[href="index.html"]:focus-visible > i {
+    html.dark body header.scythed-topbar .scythed-main-nav > a[href="/"] > i,
+  html.dark body header.scythed-topbar .scythed-main-nav > a[href="/"]:hover > i,
+  html.dark body header.scythed-topbar .scythed-main-nav > a[href="/"]:focus-visible > i {
         display: inline-block !important;
         width: auto !important;
         height: auto !important;
@@ -6854,17 +6855,17 @@ html.dark body.ambient-bg {
         transform: none !important;
         animation: none !important;
     }
-    html.dark body header.scythed-topbar .scythed-main-nav > a[href="index.html"]:hover,
-  html.dark body header.scythed-topbar .scythed-main-nav > a[href="index.html"]:focus-visible,
-  html.dark body header.scythed-topbar .scythed-main-nav > a[href="index.html"]:active {
+    html.dark body header.scythed-topbar .scythed-main-nav > a[href="/"]:hover,
+  html.dark body header.scythed-topbar .scythed-main-nav > a[href="/"]:focus-visible,
+  html.dark body header.scythed-topbar .scythed-main-nav > a[href="/"]:active {
         border-color: #52525b !important;
         background: #27272a !important;
         background-color: #27272a !important;
         color: #fff !important;
     }
-    html.dark body header.scythed-topbar .scythed-main-nav > a[href="index.html"]:hover > i,
-  html.dark body header.scythed-topbar .scythed-main-nav > a[href="index.html"]:focus-visible > i,
-  html.dark body header.scythed-topbar .scythed-main-nav > a[href="index.html"]:active > i {
+    html.dark body header.scythed-topbar .scythed-main-nav > a[href="/"]:hover > i,
+  html.dark body header.scythed-topbar .scythed-main-nav > a[href="/"]:focus-visible > i,
+  html.dark body header.scythed-topbar .scythed-main-nav > a[href="/"]:active > i {
         color: #fff !important;
     }
 }
@@ -6875,7 +6876,7 @@ html.dark body.ambient-bg {
 }
 </style>
 
-<style id="owners-brand-hover-single-color-fix">
+<style>
 .scythed-topbar .scythed-brand,
 .scythed-topbar .scythed-brand:hover,
 .scythed-topbar .scythed-brand:focus,
@@ -6916,23 +6917,23 @@ html.dark body.ambient-bg {
 }
 </style>
 
-<style id="mobile-home-icon-stable-red">
+<style>
 @media (max-width:767px) {
-    .scythed-topbar .scythed-main-nav > a[href="index.html"],
-  .scythed-topbar .scythed-main-nav > a[href="index.html"]:link,
-  .scythed-topbar .scythed-main-nav > a[href="index.html"]:visited,
-  .scythed-topbar .scythed-main-nav > a[href="index.html"]:hover,
-  .scythed-topbar .scythed-main-nav > a[href="index.html"]:focus,
-  .scythed-topbar .scythed-main-nav > a[href="index.html"]:focus-visible,
-  .scythed-topbar .scythed-main-nav > a[href="index.html"]:active {
+    .scythed-topbar .scythed-main-nav > a[href="/"],
+  .scythed-topbar .scythed-main-nav > a[href="/"]:link,
+  .scythed-topbar .scythed-main-nav > a[href="/"]:visited,
+  .scythed-topbar .scythed-main-nav > a[href="/"]:hover,
+  .scythed-topbar .scythed-main-nav > a[href="/"]:focus,
+  .scythed-topbar .scythed-main-nav > a[href="/"]:focus-visible,
+  .scythed-topbar .scythed-main-nav > a[href="/"]:active {
         color: #ff003b !important;
         -webkit-text-fill-color: #ff003b !important;
     }
-    .scythed-topbar .scythed-main-nav > a[href="index.html"] > i,
-  .scythed-topbar .scythed-main-nav > a[href="index.html"]:hover > i,
-  .scythed-topbar .scythed-main-nav > a[href="index.html"]:focus > i,
-  .scythed-topbar .scythed-main-nav > a[href="index.html"]:focus-visible > i,
-  .scythed-topbar .scythed-main-nav > a[href="index.html"]:active > i {
+    .scythed-topbar .scythed-main-nav > a[href="/"] > i,
+  .scythed-topbar .scythed-main-nav > a[href="/"]:hover > i,
+  .scythed-topbar .scythed-main-nav > a[href="/"]:focus > i,
+  .scythed-topbar .scythed-main-nav > a[href="/"]:focus-visible > i,
+  .scythed-topbar .scythed-main-nav > a[href="/"]:active > i {
         color: #ff003b !important;
         -webkit-text-fill-color: #ff003b !important;
         transition: none !important;

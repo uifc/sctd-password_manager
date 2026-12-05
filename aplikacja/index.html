@@ -5,12 +5,13 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="SCYTHED" property="og:title"/>
-<meta content="MENADŻER HASEŁ" property="og:description"/>
-<meta content="https://i.imgur.com/jIS4wrD.png" property="og:image"/>
+<meta content="TWOJE MIEJSCE NA HASŁA" property="og:description"/>
+<meta content="https://i.imgur.com/c9jDuzs.png" property="og:image"/>
 <meta content="https://scythed.xyz" property="og:url"/>
 <meta content="website" property="og:type"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<title>Scythed</title>
+<title>SCYTHED - Menedżer haseł</title>
+
 <link href="/assets/logos/logo.png?v=2" rel="icon" type="image/png"/>
 <script src="https://cdn.tailwindcss.com"></script>
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
@@ -1960,7 +1961,7 @@ html.dark * {
 <div class="bg-white/95 dark:bg-brand-card border border-zinc-200 dark:border-brand-border rounded-2xl max-w-md w-full p-6 space-y-6 glow-effect text-center backdrop-blur-md shadow-2xl">
 <div class="flex flex-col items-center justify-center space-y-2">
 <div class="w-16 h-16 rounded-2xl border border-brand-red/50 bg-zinc-100 dark:bg-black/50 flex items-center justify-center overflow-hidden p-2 mb-2 glow-effect">
-<img alt="SCYTHED Logo" class="brand-logo w-full h-full object-contain" src="assets/logos/logo.gif"/>
+<img alt="SCYTHED Logo" class="brand-logo w-full h-full object-contain" src="/assets/logos/logo.gif"/>
 </div>
 <h2 class="font-orbitron font-black text-2xl tracking-wider text-zinc-900 dark:text-white">SCYTH<span class="text-brand-red">ED</span></h2>
 <p class="text-xs text-zinc-600 dark:text-gray-400" id="auth-subtitle">Próbujesz zalogować się hasłem do aplikacji (<span class="text-brand-red font-bold" id="auth-username-placeholder">@USER</span>)</p>
@@ -2043,7 +2044,7 @@ html.dark * {
 <header class="border-b border-zinc-200 dark:border-brand-border bg-white/85 dark:bg-black/85 backdrop-blur-md sticky top-0 z-40 px-4 md:px-8 py-3 flex items-center justify-between transition-colors duration-300">
 <div class="flex items-center space-x-3">
 <div class="w-10 h-10 md:w-12 md:h-12 rounded-lg border border-transparent bg-transparent flex items-center justify-center overflow-hidden">
-<img alt="SCYTHED Logo" class="brand-logo w-full h-full object-contain p-0.5" src="assets/logos/logo.gif"/>
+<img alt="SCYTHED Logo" class="brand-logo w-full h-full object-contain p-0.5" src="/assets/logos/logo.gif"/>
 </div>
 <span class="font-orbitron font-extrabold text-xl md:text-2xl tracking-wider text-zinc-900 dark:text-white streamer-scythed-name">SCYTH<span class="text-brand-red">ED</span></span>
 </div>
@@ -2065,7 +2066,7 @@ html.dark * {
 <span class="hidden sm:inline">WCZYTAJ BACKUP</span>
 <input accept=".scythed,.json" autocomplete="off" autocorrect="off" class="hidden" id="backup-file-input" onchange="window.scythedApp.importBackup(event)" spellcheck="false" type="file"/>
 </label>
-<button class="px-3 py-1.5 bg-zinc-200/80 dark:bg-zinc-900/90 hover:bg-zinc-300 dark:hover:bg-zinc-800 text-zinc-700 dark:text-gray-200 text-xs font-bold rounded-lg border border-zinc-300 dark:border-zinc-700 transition flex items-center gap-1.5 shadow-sm" onclick="window.location.href='../index.html'" aria-label="Strona główna SCYTHED" type="button">
+<button class="px-3 py-1.5 bg-zinc-200/80 dark:bg-zinc-900/90 hover:bg-zinc-300 dark:hover:bg-zinc-800 text-zinc-700 dark:text-gray-200 text-xs font-bold rounded-lg border border-zinc-300 dark:border-zinc-700 transition flex items-center gap-1.5 shadow-sm" onclick="window.location.href='/'" aria-label="Strona główna SCYTHED" type="button">
 <i class="fas fa-house text-brand-red"></i>
 <span class="hidden sm:inline">STRONA GŁÓWNA</span>
 </button>
@@ -2186,7 +2187,7 @@ html.dark * {
 <div class="flex items-center gap-3">
 <div class="relative group -mt-7 flex-shrink-0 cursor-pointer" onclick="document.getElementById('corner-avatar-input').click();">
 <div class="w-16 h-16 rounded-xl bg-zinc-100 dark:bg-zinc-900 border-2 border-brand-red flex items-center justify-center overflow-hidden shadow-lg" id="profile-avatar-display">
-<img alt="Avatar" class="brand-logo w-full h-full object-cover p-0" id="avatar-img-preview" onerror="this.onerror=null; this.src='assets/logos/avatar.png';" src="assets/logos/avatar.png"/>
+<img alt="Avatar" class="brand-logo w-full h-full object-cover p-0" id="avatar-img-preview" onerror="this.onerror=null; this.src='/assets/logos/avatar.png';" src="/assets/logos/avatar.png"/>
 </div>
 <div class="absolute inset-0 bg-black/60 rounded-xl flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
 <i class="fas fa-camera text-white text-xs"></i>
@@ -2703,66 +2704,66 @@ html.dark * {
             }
 
             const PLATFORMS = [
-                { id: 'allegro', name: 'Allegro', icon: 'fa-solid fa-bag-shopping', color: '#FF5A00', logo: 'assets/logos/allegro.png' },
-                { id: 'battlenet', name: 'Battle.net', icon: 'fa-solid fa-bolt', color: '#00aeef', logo: 'assets/logos/battlenet.png' },
-                { id: 'discord', name: 'Discord', icon: 'fa-brands fa-discord', color: '#5865F2', logo: 'assets/logos/discord.png' },
-                { id: 'ea', name: 'EA App', icon: 'fa-solid fa-gamepad', color: '#ff4500', logo: 'assets/logos/ea.png' },
-                { id: 'epic', name: 'Epic Games', icon: 'fa-solid fa-shield-cat', color: '#ffffff', logo: 'assets/logos/epic.png', themeAdaptive: true },
-                { id: 'facebook', name: 'Facebook', icon: 'fa-brands fa-facebook', color: '#1877F2', logo: 'assets/logos/facebook.png' },
-                { id: 'gmail', name: 'Gmail', icon: 'fa-brands fa-google', color: '#ea4335', logo: 'assets/logos/gmail.png' },
-                { id: 'poczta', name: 'Poczta', icon: 'fa-solid fa-envelope', color: '#2563eb', logo: 'assets/logos/poczta.png' },
-                { id: 'gog', name: 'GOG Galaxy', icon: 'fa-solid fa-compact-disc', color: '#8a2be2', logo: 'assets/logos/gog.png' },
-                { id: 'icloud', name: 'iCloud Mail', icon: 'fa-brands fa-apple', color: '#a6b4c9', logo: 'assets/logos/icloud.png' },
-                { id: 'instagram', name: 'Instagram', icon: 'fa-brands fa-instagram', color: '#E4405F', logo: 'assets/logos/instagram.png' },
-                { id: 'minecraft', name: 'Minecraft', icon: 'fa-solid fa-cubes', color: '#5b8731', logo: 'assets/logos/minecraft.png' },
-                { id: 'netflix', name: 'Netflix', icon: 'fa-solid fa-tv', color: '#E50914', logo: 'assets/logos/netflix.png' },
-                { id: 'outlook', name: 'Outlook', icon: 'fa-solid fa-envelope', color: '#0078d4', logo: 'assets/logos/outlook.png' },
-                { id: 'proton', name: 'ProtonMail', icon: 'fa-solid fa-lock', color: '#6d4aff', logo: 'assets/logos/proton.png' },
-                { id: 'riot', name: 'Riot Games', icon: 'fa-solid fa-crown', color: '#d00c14', logo: 'assets/logos/riot.png' },
-                { id: 'roblox', name: 'Roblox', icon: 'fa-solid fa-cube', color: '#e2231a', logo: 'assets/logos/roblox.png' },
-                { id: 'rockstar', name: 'Rockstar Games', icon: 'fa-solid fa-star', color: '#fcaf17', logo: 'assets/logos/rockstar.png' },
-                { id: 'snapchat', name: 'Snapchat', icon: 'fa-brands fa-snapchat', color: '#FFFC00', logo: 'assets/logos/snapchat.png' },
-                { id: 'spotify', name: 'Spotify', icon: 'fa-brands fa-spotify', color: '#1DB954', logo: 'assets/logos/spotify.png' },
-                { id: 'steam', name: 'Steam', icon: 'fa-brands fa-steam', color: '#171a21', logo: 'assets/logos/steam.png', themeAdaptive: true },
-                { id: 'tiktok', name: 'TikTok', icon: 'fa-brands fa-tiktok', color: '#ff0050', logo: 'assets/logos/tiktok.png' },
-                { id: 'twitch', name: 'Twitch', icon: 'fa-brands fa-twitch', color: '#9146FF', logo: 'assets/logos/twitch.png' },
-                { id: 'ubisoft', name: 'Ubisoft Connect', icon: 'fa-solid fa-ghost', color: '#0070ff', logo: 'assets/logos/ubisoft.png' },
-                { id: 'whatsapp', name: 'WhatsApp', icon: 'fa-brands fa-whatsapp', color: '#25D366', logo: 'assets/logos/whatsapp.png' },
-                { id: 'x', name: 'X (Twitter)', icon: 'fa-brands fa-x-twitter', color: '#ffffff', logo: 'assets/logos/x.png', themeAdaptive: true },
-                { id: 'yahoo', name: 'Yahoo Mail', icon: 'fa-brands fa-yahoo', color: '#6001d2', logo: 'assets/logos/yahoo.png' },
+                { id: 'allegro', name: 'Allegro', icon: 'fa-solid fa-bag-shopping', color: '#FF5A00', logo: '/assets/logos/allegro.png' },
+                { id: 'battlenet', name: 'Battle.net', icon: 'fa-solid fa-bolt', color: '#00aeef', logo: '/assets/logos/battlenet.png' },
+                { id: 'discord', name: 'Discord', icon: 'fa-brands fa-discord', color: '#5865F2', logo: '/assets/logos/discord.png' },
+                { id: 'ea', name: 'EA App', icon: 'fa-solid fa-gamepad', color: '#ff4500', logo: '/assets/logos/ea.png' },
+                { id: 'epic', name: 'Epic Games', icon: 'fa-solid fa-shield-cat', color: '#ffffff', logo: '/assets/logos/epic.png', themeAdaptive: true },
+                { id: 'facebook', name: 'Facebook', icon: 'fa-brands fa-facebook', color: '#1877F2', logo: '/assets/logos/facebook.png' },
+                { id: 'gmail', name: 'Gmail', icon: 'fa-brands fa-google', color: '#ea4335', logo: '/assets/logos/gmail.png' },
+                { id: 'poczta', name: 'Poczta', icon: 'fa-solid fa-envelope', color: '#2563eb', logo: '/assets/logos/poczta.png' },
+                { id: 'gog', name: 'GOG Galaxy', icon: 'fa-solid fa-compact-disc', color: '#8a2be2', logo: '/assets/logos/gog.png' },
+                { id: 'icloud', name: 'iCloud Mail', icon: 'fa-brands fa-apple', color: '#a6b4c9', logo: '/assets/logos/icloud.png' },
+                { id: 'instagram', name: 'Instagram', icon: 'fa-brands fa-instagram', color: '#E4405F', logo: '/assets/logos/instagram.png' },
+                { id: 'minecraft', name: 'Minecraft', icon: 'fa-solid fa-cubes', color: '#5b8731', logo: '/assets/logos/minecraft.png' },
+                { id: 'netflix', name: 'Netflix', icon: 'fa-solid fa-tv', color: '#E50914', logo: '/assets/logos/netflix.png' },
+                { id: 'outlook', name: 'Outlook', icon: 'fa-solid fa-envelope', color: '#0078d4', logo: '/assets/logos/outlook.png' },
+                { id: 'proton', name: 'ProtonMail', icon: 'fa-solid fa-lock', color: '#6d4aff', logo: '/assets/logos/proton.png' },
+                { id: 'riot', name: 'Riot Games', icon: 'fa-solid fa-crown', color: '#d00c14', logo: '/assets/logos/riot.png' },
+                { id: 'roblox', name: 'Roblox', icon: 'fa-solid fa-cube', color: '#e2231a', logo: '/assets/logos/roblox.png' },
+                { id: 'rockstar', name: 'Rockstar Games', icon: 'fa-solid fa-star', color: '#fcaf17', logo: '/assets/logos/rockstar.png' },
+                { id: 'snapchat', name: 'Snapchat', icon: 'fa-brands fa-snapchat', color: '#FFFC00', logo: '/assets/logos/snapchat.png' },
+                { id: 'spotify', name: 'Spotify', icon: 'fa-brands fa-spotify', color: '#1DB954', logo: '/assets/logos/spotify.png' },
+                { id: 'steam', name: 'Steam', icon: 'fa-brands fa-steam', color: '#171a21', logo: '/assets/logos/steam.png', themeAdaptive: true },
+                { id: 'tiktok', name: 'TikTok', icon: 'fa-brands fa-tiktok', color: '#ff0050', logo: '/assets/logos/tiktok.png' },
+                { id: 'twitch', name: 'Twitch', icon: 'fa-brands fa-twitch', color: '#9146FF', logo: '/assets/logos/twitch.png' },
+                { id: 'ubisoft', name: 'Ubisoft Connect', icon: 'fa-solid fa-ghost', color: '#0070ff', logo: '/assets/logos/ubisoft.png' },
+                { id: 'whatsapp', name: 'WhatsApp', icon: 'fa-brands fa-whatsapp', color: '#25D366', logo: '/assets/logos/whatsapp.png' },
+                { id: 'x', name: 'X (Twitter)', icon: 'fa-brands fa-x-twitter', color: '#ffffff', logo: '/assets/logos/x.png', themeAdaptive: true },
+                { id: 'yahoo', name: 'Yahoo Mail', icon: 'fa-brands fa-yahoo', color: '#6001d2', logo: '/assets/logos/yahoo.png' },
 
-                { id: 'g2a', name: 'G2A', icon: 'fa-solid fa-gamepad', color: '#ff5a00', logo: 'assets/logos/g2a.png' },
-                { id: 'eldorado', name: 'Eldorado', icon: 'fa-solid fa-coins', color: '#f5b942', logo: 'assets/logos/eldorado.png' },
-                { id: 'eneba', name: 'Eneba', icon: 'fa-solid fa-gamepad', color: '#6f3cff', logo: 'assets/logos/eneba.png' },
-                { id: 'kinguin', name: 'Kinguin', icon: 'fa-solid fa-crown', color: '#00a651', logo: 'assets/logos/kinguin.png' },
+                { id: 'g2a', name: 'G2A', icon: 'fa-solid fa-gamepad', color: '#ff5a00', logo: '/assets/logos/g2a.png' },
+                { id: 'eldorado', name: 'Eldorado', icon: 'fa-solid fa-coins', color: '#f5b942', logo: '/assets/logos/eldorado.png' },
+                { id: 'eneba', name: 'Eneba', icon: 'fa-solid fa-gamepad', color: '#6f3cff', logo: '/assets/logos/eneba.png' },
+                { id: 'kinguin', name: 'Kinguin', icon: 'fa-solid fa-crown', color: '#00a651', logo: '/assets/logos/kinguin.png' },
                 { id: 'other', name: 'Inne', icon: 'fa-solid fa-folder', color: '#9ca3af' },
 
-                { id: 'primevideo', name: 'Prime Video', icon: 'fa-solid fa-play', color: '#00A8E1', logo: 'assets/logos/primevideo.png' },
-                { id: 'disney', name: 'Disney', icon: 'fa-solid fa-wand-magic-sparkles', color: '#113CCF', logo: 'assets/logos/disney.png' },
-                { id: 'hbo', name: 'HBO', icon: 'fa-solid fa-tv', color: '#ffffff', logo: 'assets/logos/hbo.png', themeAdaptive: true },
+                { id: 'primevideo', name: 'Prime Video', icon: 'fa-solid fa-play', color: '#00A8E1', logo: '/assets/logos/primevideo.png' },
+                { id: 'disney', name: 'Disney', icon: 'fa-solid fa-wand-magic-sparkles', color: '#113CCF', logo: '/assets/logos/disney.png' },
+                { id: 'hbo', name: 'HBO', icon: 'fa-solid fa-tv', color: '#ffffff', logo: '/assets/logos/hbo.png', themeAdaptive: true },
 
-                { id: 'youtube', name: 'YouTube', icon: 'fa-brands fa-youtube', color: '#FF0000', logo: 'assets/logos/youtube.png' },
-                { id: 'google', name: 'Google', icon: 'fa-brands fa-google', color: '#4285F4', logo: 'assets/logos/google.png' },
-                { id: 'github', name: 'GitHub', icon: 'fa-brands fa-github', color: '#181717', logo: 'assets/logos/github.png', themeAdaptive: true },
-                { id: 'reddit', name: 'Reddit', icon: 'fa-brands fa-reddit', color: '#FF4500', logo: 'assets/logos/reddit.png' },
-                { id: 'telegram', name: 'Telegram', icon: 'fa-brands fa-telegram', color: '#229ED9', logo: 'assets/logos/telegram.png' },
-                { id: 'signal', name: 'Signal', icon: 'fa-solid fa-comment', color: '#3A76F0', logo: 'assets/logos/signal.png' },
-                { id: 'apple', name: 'Apple', icon: 'fa-brands fa-apple', color: '#111111', logo: 'assets/logos/apple.png', themeAdaptive: true },
-                { id: 'linkedin', name: 'LinkedIn', icon: 'fa-brands fa-linkedin', color: '#0A66C2', logo: 'assets/logos/linkedin.png' },
-                { id: 'soundcloud', name: 'SoundCloud', icon: 'fa-brands fa-soundcloud', color: '#FF5500', logo: 'assets/logos/soundcloud.png' },
-                { id: 'bluesky', name: 'Bluesky', icon: 'fa-solid fa-cloud', color: '#1185FE', logo: 'assets/logos/bluesky.png' },
-                { id: 'olx', name: 'OLX', icon: 'fa-solid fa-tag', color: '#002F34', logo: 'assets/logos/olx.png', themeAdaptive: true },
-                { id: 'ebay', name: 'eBay', icon: 'fa-brands fa-ebay', color: '#E53238', logo: 'assets/logos/ebay.png' },
-                { id: 'vinted', name: 'Vinted', icon: 'fa-solid fa-shirt', color: '#007782', logo: 'assets/logos/vinted.png' },
-                { id: 'microsoft', name: 'Microsoft', icon: 'fa-brands fa-microsoft', color: '#737373', logo: 'assets/logos/microsoft.png', themeAdaptive: true },
-                { id: 'pinterest', name: 'Pinterest', icon: 'fa-brands fa-pinterest', color: '#E60023', logo: 'assets/logos/pinterest.png' },
-                { id: 'patreon', name: 'Patreon', icon: 'fa-brands fa-patreon', color: '#FF424D', logo: 'assets/logos/patreon.png' },
-                { id: 'paypal', name: 'PayPal', icon: 'fa-brands fa-paypal', color: '#003087', logo: 'assets/logos/paypal.png' },
-                { id: 'kick', name: 'Kick', icon: 'fa-solid fa-play', color: '#53FC18', logo: 'assets/logos/kick.png' },
+                { id: 'youtube', name: 'YouTube', icon: 'fa-brands fa-youtube', color: '#FF0000', logo: '/assets/logos/youtube.png' },
+                { id: 'google', name: 'Google', icon: 'fa-brands fa-google', color: '#4285F4', logo: '/assets/logos/google.png' },
+                { id: 'github', name: 'GitHub', icon: 'fa-brands fa-github', color: '#181717', logo: '/assets/logos/github.png', themeAdaptive: true },
+                { id: 'reddit', name: 'Reddit', icon: 'fa-brands fa-reddit', color: '#FF4500', logo: '/assets/logos/reddit.png' },
+                { id: 'telegram', name: 'Telegram', icon: 'fa-brands fa-telegram', color: '#229ED9', logo: '/assets/logos/telegram.png' },
+                { id: 'signal', name: 'Signal', icon: 'fa-solid fa-comment', color: '#3A76F0', logo: '/assets/logos/signal.png' },
+                { id: 'apple', name: 'Apple', icon: 'fa-brands fa-apple', color: '#111111', logo: '/assets/logos/apple.png', themeAdaptive: true },
+                { id: 'linkedin', name: 'LinkedIn', icon: 'fa-brands fa-linkedin', color: '#0A66C2', logo: '/assets/logos/linkedin.png' },
+                { id: 'soundcloud', name: 'SoundCloud', icon: 'fa-brands fa-soundcloud', color: '#FF5500', logo: '/assets/logos/soundcloud.png' },
+                { id: 'bluesky', name: 'Bluesky', icon: 'fa-solid fa-cloud', color: '#1185FE', logo: '/assets/logos/bluesky.png' },
+                { id: 'olx', name: 'OLX', icon: 'fa-solid fa-tag', color: '#002F34', logo: '/assets/logos/olx.png', themeAdaptive: true },
+                { id: 'ebay', name: 'eBay', icon: 'fa-brands fa-ebay', color: '#E53238', logo: '/assets/logos/ebay.png' },
+                { id: 'vinted', name: 'Vinted', icon: 'fa-solid fa-shirt', color: '#007782', logo: '/assets/logos/vinted.png' },
+                { id: 'microsoft', name: 'Microsoft', icon: 'fa-brands fa-microsoft', color: '#737373', logo: '/assets/logos/microsoft.png', themeAdaptive: true },
+                { id: 'pinterest', name: 'Pinterest', icon: 'fa-brands fa-pinterest', color: '#E60023', logo: '/assets/logos/pinterest.png' },
+                { id: 'patreon', name: 'Patreon', icon: 'fa-brands fa-patreon', color: '#FF424D', logo: '/assets/logos/patreon.png' },
+                { id: 'paypal', name: 'PayPal', icon: 'fa-brands fa-paypal', color: '#003087', logo: '/assets/logos/paypal.png' },
+                { id: 'kick', name: 'Kick', icon: 'fa-solid fa-play', color: '#53FC18', logo: '/assets/logos/kick.png' },
 
-                { id: 'playstation', name: 'PlayStation', icon: 'fa-brands fa-playstation', color: '#003791', logo: 'assets/logos/playstation.png' },
-                { id: 'xbox', name: 'Xbox', icon: 'fa-brands fa-xbox', color: '#107C10', logo: 'assets/logos/xbox.png' },
-                { id: 'nintendo', name: 'Nintendo', icon: 'fa-solid fa-gamepad', color: '#E60012', logo: 'assets/logos/nintendo.png' }
+                { id: 'playstation', name: 'PlayStation', icon: 'fa-brands fa-playstation', color: '#003791', logo: '/assets/logos/playstation.png' },
+                { id: 'xbox', name: 'Xbox', icon: 'fa-brands fa-xbox', color: '#107C10', logo: '/assets/logos/xbox.png' },
+                { id: 'nintendo', name: 'Nintendo', icon: 'fa-solid fa-gamepad', color: '#E60012', logo: '/assets/logos/nintendo.png' }
             ].filter(platform => {
                 const normalizePlatform = value => String(value || '').toLowerCase().replace(/[^a-z0-9]/g, '');
                 const blockedPlatforms = ['electrum', 'binance', 'trustwallet'];
@@ -2831,7 +2832,7 @@ html.dark * {
             let username = 'USER';
             let privilegedNameGateRunning = false;
             let privilegedNameVerifiedFor = '';
-            let avatarUrl = 'assets/logos/avatar.png';
+            let avatarUrl = '/assets/logos/avatar.png';
             let bannerUrl = null;
             let appBgUrl = null;
             let appBgBlur = 0;
@@ -3037,7 +3038,7 @@ html.dark * {
                     name: (entry && entry.customPlatform) ? entry.customPlatform : 'Nieznana platforma',
                     icon: 'fa-solid fa-globe',
                     color: '#8a8a8a',
-                    logo: 'assets/logos/blank.png'
+                    logo: '/assets/logos/blank.png'
                 };
             }
 
@@ -5805,7 +5806,7 @@ html.dark * {
                     if (idx !== -1) {
                         vaultEntries[idx].platform = platform;
                         vaultEntries[idx].customPlatform = customPlatform;
-                        vaultEntries[idx].customIcon = platform === 'other' ? 'assets/logos/blank.png' : null;
+                        vaultEntries[idx].customIcon = platform === 'other' ? '/assets/logos/blank.png' : null;
                         vaultEntries[idx].account = account;
                         if (vaultEntries[idx].password !== password) {
                             vaultEntries[idx].passwordHistory = [...(vaultEntries[idx].passwordHistory || []), { password: vaultEntries[idx].password, changedAt: new Date().toISOString() }].slice(-10);
@@ -5824,7 +5825,7 @@ html.dark * {
                         id: 'entry_' + Date.now() + '_' + Math.random().toString(36).substr(2, 5),
                         platform: platform,
                         customPlatform: customPlatform,
-                        customIcon: platform === 'other' ? 'assets/logos/blank.png' : null,
+                        customIcon: platform === 'other' ? '/assets/logos/blank.png' : null,
                         account: account,
                         password: password,
                         description: description,
@@ -6048,7 +6049,7 @@ html.dark * {
                 filtered.forEach(entry => {
                     const pObj = PLATFORMS.find(p => p.id === entry.platform) || getFallbackPlatform(entry);
                     const platformName = (entry.platform === 'other' && entry.customPlatform ? entry.customPlatform : pObj.name);
-                    const displayPlatform = entry.platform === 'other' ? { ...pObj, name: platformName, logo: 'assets/logos/blank.png' } : pObj;
+                    const displayPlatform = entry.platform === 'other' ? { ...pObj, name: platformName, logo: '/assets/logos/blank.png' } : pObj;
                     const logoClass = 'platform-logo';
                     const iconHtml = displayPlatform.logo
                         ? `<img src="${displayPlatform.logo}" alt="${escapeHtml(platformName)} logo" class="${logoClass} w-8 h-8 object-contain" loading="lazy" onerror="this.onerror=null; this.style.display='none'; const fallback=this.nextElementSibling; if (fallback) fallback.classList.remove('hidden');"><i class="${displayPlatform.icon} theme-platform-icon text-lg hidden"></i>`
@@ -6553,7 +6554,7 @@ html.dark * {
                         } else if (!importedData.avatarUrl) {
                             await removeProfileImageBlob('avatar');
                             revokeProfileObjectUrl('avatar');
-                            avatarUrl = 'assets/logos/avatar.png';
+                            avatarUrl = '/assets/logos/avatar.png';
                             localStorage.removeItem(STORAGE_KEYS.AVATAR);
                         }
                     } catch (avatarErr) {
