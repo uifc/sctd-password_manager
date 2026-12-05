@@ -13199,15 +13199,36 @@ html.dark #modal-settings #app-bg-effects-panel .flex.items-center.gap-1:has(#bg
 <style>
 #profile-badges-container #badge-zasluzony,
 #scythed-admin-modal .admin-list-badge.admin-list-zasluzony,
-#scythed-admin-modal .admin-list-badge.admin-list-zasluzony:hover {
-    background: #ffffff !important;
-    background-color: #ffffff !important;
-    background-image: none !important;
-    border: 1px solid #e6c46b !important;
-    border-color: #e6c46b !important;
-    color: #c99a24 !important;
-    box-shadow: 0 2px 7px rgba(0, 0, 0, .12) !important;
-    animation: none !important;
+#scythed-admin-modal .admin-list-badge.admin-list-zasluzony:hover,
+#scythed-admin-modal .admin-list-badge.admin-list-zasluzony:focus {
+    background-color: #713f12 !important;
+    background-image: linear-gradient(120deg,#713f12 0%,#a16207 28%,#854d0e 55%,#ca8a04 78%,#713f12 100%) !important;
+    background-size: 220% 220% !important;
+    border: 1px solid #eab308 !important;
+    border-color: #eab308 !important;
+    color: #facc15 !important;
+    box-shadow: 0 0 5px rgba(250,204,21,.18) !important;
+    animation: badgeGradientShift 3.2s ease-in-out infinite,
+               badgePulseGlow 2.2s ease-in-out infinite !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+#profile-badges-container #badge-zasluzony > i,
+#scythed-admin-modal .admin-list-badge.admin-list-zasluzony > i {
+    color: #facc15 !important;
+    -webkit-text-fill-color: #facc15 !important;
+}
+#profile-badges-container #badge-zasluzony::after,
+#scythed-admin-modal .admin-list-badge.admin-list-zasluzony::after {
+    content: "" !important;
+    position: absolute !important;
+    inset: -35% auto -35% 0 !important;
+    width: 34% !important;
+    pointer-events: none !important;
+    border: 0 !important;
+    background: linear-gradient(90deg,transparent,rgba(255,255,255,.52),transparent) !important;
+    transform: translateX(-150%) skewX(-18deg);
+    animation: scythedBadgeShineUnified 3.2s ease-in-out infinite !important;
 }
 
 @media (hover: none), (pointer: coarse), (max-width: 767px) {
@@ -13264,6 +13285,66 @@ html.dark #modal-settings #app-bg-effects-panel .flex.items-center.gap-1:has(#bg
     }
 }
 </style>
+
+
+<script>
+(function () {
+    const polishToAscii = value => String(value)
+        .replace(/[ąĄćĆęĘłŁńŃóÓśŚźŹżŻ]/g, ch => ({
+            'ą':'a','Ą':'A','ć':'c','Ć':'C','ę':'e','Ę':'E',
+            'ł':'l','Ł':'L','ń':'n','Ń':'N','ó':'o','Ó':'O',
+            'ś':'s','Ś':'S','ź':'z','Ź':'Z','ż':'z','Ż':'Z'
+        })[ch]);
+    const isOrbitron = element => {
+        if (!element || element.nodeType !== 1) return false;
+        const family = getComputedStyle(element).fontFamily || '';
+        return /Orbitron/i.test(family);
+    };
+    const cleanElement = element => {
+        if (!isOrbitron(element)) return;
+        const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
+        const nodes = [];
+        while (walker.nextNode()) nodes.push(walker.currentNode);
+        nodes.forEach(node => {
+            const cleaned = polishToAscii(node.nodeValue);
+            if (cleaned !== node.nodeValue) node.nodeValue = cleaned;
+        });
+        ['title', 'aria-label', 'data-tooltip'].forEach(attribute => {
+            const value = element.getAttribute(attribute);
+            if (value) {
+                const cleaned = polishToAscii(value);
+                if (cleaned !== value) element.setAttribute(attribute, cleaned);
+            }
+        });
+    };
+    const cleanTree = root => {
+        if (!root) return;
+        if (root.nodeType === 1) {
+            cleanElement(root);
+            root.querySelectorAll('*').forEach(cleanElement);
+        } else if (root.nodeType === 3 && isOrbitron(root.parentElement)) {
+            root.nodeValue = polishToAscii(root.nodeValue);
+        }
+    };
+    const start = () => {
+        cleanTree(document.documentElement);
+        const observer = new MutationObserver(records => {
+            records.forEach(record => {
+                if (record.type === 'characterData') cleanTree(record.target);
+                else record.addedNodes.forEach(cleanTree);
+                if (record.type === 'attributes') cleanElement(record.target);
+            });
+        });
+        observer.observe(document.documentElement, {
+            subtree: true, childList: true, characterData: true,
+            attributes: true, attributeFilter: ['class', 'style', 'title', 'aria-label', 'data-tooltip']
+        });
+    };
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', start, { once: true });
+    } else start();
+})();
+</script>
 
 </body>
 </html>
